@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ananya Shailesh • Interactive Resume</title>
+    <meta name="description" content="Interactive resume of Ananya Shailesh – AI & Robotics | Full‑stack | Flutter" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="scrollbar" aria-hidden="true"></div>
+    <!-- Animated background canvas -->
+    <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="brand">
+        <div class="avatar" aria-hidden="true">A</div>
+        <div class="title-group">
+          <h1 class="name">Ananya Shailesh</h1>
+          <p class="tag">AI & Robotics • Full‑Stack • Flutter</p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#extracurricular">Extracurricular</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fa fa-moon"></i></button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section" data-animate>
+        <div class="hero-content card">
+          <h2>Hello! I'm <span class="accent">Ananya</span>.</h2>
+          <p>
+            Ambitious and results‑driven third‑year B.Tech student in Computer Science with a specialization in
+            Artificial Intelligence and Robotics. Passionate about intelligent systems, optimized algorithms, and
+            building delightful apps. I enjoy working on impactful projects that blend AI, mobile, and web.
+          </p>
+          <p class="type-line">I build <span id="typewriter" class="type"></span></p>
+          <div class="cta-group stagger">
+            <a class="btn primary" href="#projects">See my projects</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+          <ul class="links stagger">
+            <li><a href="mailto:ananyashailesh321@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a></li>
+            <li><a href="tel:+919074269285"><i class="fa-solid fa-phone"></i> +91 9074269285</a></li>
+            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/ananyashailesh" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></li>
+          </ul>
+        </div>
+      </section>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to About"><i class="fa-solid fa-angles-down"></i></a>
+
+      <section id="about" class="section" data-animate>
+        <div class="card">
+          <h3>Career Objective</h3>
+          <p>
+            Eager to contribute to cutting‑edge technologies with a strong focus on optimization, collaboration, and
+            continuous learning. I am proficient in Python, Java, C, C++, and Flutter with a solid understanding of
+            data structures and problem‑solving.
+          </p>
+        </div>
+      </section>
+
+      <section id="education" class="section" data-animate>
+        <div class="card">
+          <h3>Education</h3>
+          <div class="timeline stagger">
+            <div class="timeline-item">
+              <div class="when">2023 – Present</div>
+              <div class="what">
+                <strong>BTech, Computer Science with AI & Robotics</strong>, Vellore Institute of Technology, Chennai
+                <span class="chip">CGPA: 9.76/10</span>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="when">2023</div>
+              <div class="what"><strong>Class 12</strong>, Mount Bethany Public School, Pathanamthitta, Kerala <span class="chip">97%</span></div>
+            </div>
+            <div class="timeline-item">
+              <div class="when">2021</div>
+              <div class="what"><strong>Class 10</strong>, Mount Bethany Public School, Pathanamthitta, Kerala <span class="chip">99%</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" data-animate>
+        <div class="card">
+          <h3>Technical Skills</h3>
+          <div class="skills-grid stagger">
+            <div>
+              <h4>Programming</h4>
+              <ul class="tags">
+                <li>Java</li><li>JavaScript</li><li>Python</li><li>C</li><li>C++</li><li>MATLAB</li><li>Dart</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Web & Database</h4>
+              <ul class="tags">
+                <li>HTML</li><li>CSS</li><li>MySQL</li><li>SQL Server (SSMS)</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Frameworks & Libraries</h4>
+              <ul class="tags">
+                <li>Node.js</li><li>EJS</li><li>Bootstrap</li><li>React.js</li><li>React Native</li><li>Flutter</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Tools</h4>
+              <ul class="tags">
+                <li>Git</li><li>Docker</li><li>Postman</li><li>Linux</li><li>VS Code</li><li>IntelliJ IDEA</li><li>Eclipse</li><li>Microsoft Office</li>
+              </ul>
+            </div>
+            <div>
+              <h4>AI / ML</h4>
+              <ul class="tags">
+                <li>TensorFlow</li><li>PyTorch</li><li>scikit‑learn</li><li>OpenCV</li><li>NumPy</li><li>Pandas</li><li>NLP</li><li>Computer Vision</li><li>Reinforcement Learning</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" data-animate>
+        <div class="card">
+          <h3>Projects</h3>
+
+          <div class="projects-grid stagger">
+            <article class="project tilt" tabindex="0">
+              <div class="project-header">
+                <h4>PawGuard</h4>
+                <span class="chips">
+                  <span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">Google Maps</span>
+                </span>
+              </div>
+              <p>
+                Mobile app to improve animal welfare by connecting adopters with shelters, vets, rescue teams, and ethical
+                pet vendors. Includes adoptions, donations, vet services, rescue ops with geo‑tagged media, and a
+                curated marketplace.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ananyashailesh/petadoptionapp" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+
+            <article class="project tilt" tabindex="0">
+              <div class="project-header">
+                <h4>AI‑Powered Language Flashcard App</h4>
+                <span class="chips">
+                  <span class="chip">React</span><span class="chip">Gemini API</span><span class="chip">Web Speech API</span>
+                </span>
+              </div>
+              <p>
+                Smart web app that generates personalized flashcards, adaptive quizzes, text‑to‑speech, pronunciation
+                practice, and progress tracking for languages such as Japanese, Korean, French, and Spanish.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ananyashailesh/petadoptionapp" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+
+            <article class="project tilt" tabindex="0">
+              <div class="project-header">
+                <h4>Autonomous Fire‑Fighting Robot</h4>
+                <span class="chips">
+                  <span class="chip">Robotics</span><span class="chip">Embedded</span><span class="chip">Sensors</span>
+                </span>
+              </div>
+              <p>
+                Designed and built an autonomous robot that detects flame sources and high temperatures using IR/flame
+                and temperature sensors, navigates with obstacle avoidance, and activates a water pump for suppression.
+                Implemented robust control loops and safety interlocks for real‑world testing.
+              </p>
+              <div class="project-links"><span class="chip" title="Private/Local project">No public link</span></div>
+            </article>
+
+            <article class="project tilt" tabindex="0">
+              <div class="project-header">
+                <h4>Redis Server from Scratch</h4>
+                <span class="chips">
+                  <span class="chip">C++</span><span class="chip">Networking</span><span class="chip">Systems</span>
+                </span>
+              </div>
+              <p>
+                Implemented a Redis‑compatible server in C++ supporting the RESP protocol, core commands (GET/SET/EXPIRE),
+                simple persistence, and basic replication semantics with a command parser and event loop.
+              </p>
+              <div class="project-links"><span class="chip" title="Private/Local project">No public link</span></div>
+            </article>
+
+            <article class="project tilt" tabindex="0">
+              <div class="project-header">
+                <h4>JavaScript Chatbot</h4>
+                <span class="chips">
+                  <span class="chip">JavaScript</span><span class="chip">Web</span>
+                </span>
+              </div>
+              <p>
+                Built a browser‑based chatbot with conversational flow and UI components. Implements intent matching and
+                modular responses with a clean, responsive layout.
+              </p>
+              <div class="project-links">
+                <a href="https://github.com/ananyashailesh/chatbot1" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Repo</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="achievements" class="section" data-animate>
+        <div class="card">
+          <h3>Achievements</h3>
+          <ul class="list">
+            <li>Secured <strong>Rank 3</strong> in first year, AI and Robotics Engineering (VIT Chennai).</li>
+            <li>Achieved <strong>Rank 1</strong> in second year, AI and Robotics Engineering (VIT Chennai).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="extracurricular" class="section" data-animate>
+        <div class="card">
+          <h3>Extracurricular Experience</h3>
+          <ul class="list">
+            <li>Committee Member – Event Management Team, <strong>Vibrance'25</strong> (Annual College Fest, VIT Chennai).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section" data-animate>
+        <div class="card contact-card">
+          <h3>Get in touch</h3>
+          <p>I’m open to internships, collaborations, and cool projects. Let’s build something great.</p>
+          <div class="contact-actions">
+            <a class="btn primary" href="mailto:ananyashailesh321@gmail.com"><i class="fa-solid fa-paper-plane"></i> Email me</a>
+            <a class="btn ghost" href="https://github.com/ananyashailesh" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a class="btn ghost" href="https://www.linkedin.com/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Ananya Shailesh • Built with HTML, CSS and JS</p>
+    </footer>
+
+    <button id="toTop" class="btn to-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
+
