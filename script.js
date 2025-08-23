@@ -1,4 +1,4 @@
-// Canvas particle-flow background with parallax and link effects
+
 (function initBackground() {
   const canvas = document.getElementById('bgCanvas');
   const ctx = canvas.getContext('2d');
